@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu — Beejan Restaurant</title>
+<meta name="description" content="Explore Beejan Restaurant's menu of Chitrali heritage dishes, mountain-grown produce, and refined mains, breads, and desserts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Jost:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a href="index.html" class="brand"><span class="brand-mark">BEEJAN</span> Restaurant</a>
+  <nav class="nav">
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="btn btn-solid">Reserve</a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<section class="page-header">
+  <div class="page-header-media">
+    <img src="https://d3owbckoeihl9o.cloudfront.net/images/10at/wp-content/uploads/2019/05/59-Pakistan-Chitral-Valley-Overland-1940x480-1200x630.jpg" alt="Table setting with mountain view — placeholder">
+  </div>
+  <div class="wrap page-header-content">
+    <span class="eyebrow">The Menu</span>
+    <h1>Rooted in the valley,<br>refined at the table</h1>
+    <p class="page-header-sub">Seasonal, mountain-forward cooking — from Chitrali staples passed down through generations to contemporary plates built around local trout, walnut, and apricot. Prices in Pakistani Rupees.</p>
+  </div>
+</section>
+
+<section class="section section-dark section-tight">
+  <div class="wrap">
+
+    <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+      <button class="menu-tab is-active" data-target="starters">Starters</button>
+      <button class="menu-tab" data-target="mains">Mains</button>
+      <button class="menu-tab" data-target="chitrali">Chitrali Heritage</button>
+      <button class="menu-tab" data-target="breads">Breads &amp; Sides</button>
+      <button class="menu-tab" data-target="desserts">Desserts</button>
+      <button class="menu-tab" data-target="drinks">Beverages</button>
+    </div>
+
+    <!-- Starters -->
+    <div class="menu-category is-active" id="starters">
+      <p class="menu-category-intro">Small plates to open the meal, built around whatever the garden and river have given us that week.</p>
+      <div class="menu-list">
+        <div class="menu-row">
+          <span class="menu-row-name">Walnut &amp; Herb Soup</span>
+          <span class="menu-row-leader"></span>
+          <span class="menu-row-price">Rs 750</span>
+          <span class="menu-row-desc">Toasted mountain walnuts, wild greens, cream.</span>
+        </div>
+        <div class="menu-row">
+          <span class="menu-row-name">River Trout Tartare</span>
+          <span class="menu-row-leader"></span>
+          <span class="menu-row-tag">Signature</span>
+          <span class="menu-row-price">Rs 1,350</span>
+          <span class="menu-row-desc">Chitral river trout, citrus, mountain chili oil.</span>
+        </div>
+        <div class="menu-row">
+          <span class="menu-row-name">Grilled Vegetable Plate</span>
+          <span class="menu-row-leader"></span>
+          <span class="menu-row-tag">Vegetarian</span>
+          <span class="menu-row-price">Rs 850</span>
+          <span class="menu-row-desc">Seasonal valley vegetables, yoghurt, sumac.</span>
+        </div>
+        <div class="menu-row">
+          <span class="menu-row-name">Apricot &amp; Feta Salad</span>
+          <span class="menu-row-leader"></span>
+          <span class="menu-row-tag">Vegetarian</span>
+          <span class="menu-row-price">Rs 900</span>
+          <span class="menu-row-desc">Dried Chitrali apricot, rocket, toasted almond.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mains -->
+    <div class="menu-category" id="mains">
+      <p class="menu-category-intro">Considered mains that bring mountain ingredients into a broader, contemporary frame.</p>
+      <div class="menu-list">
+        <div class="menu-row">
+          <span class="menu-row-name">Pan-Seared River Trout</span>
+          <span class="menu-row-leader"></span>
+          <span class="menu-row-tag">Signature</span>
+          <span class="menu-row-price">Rs 2,400</span>
+          <span class="menu-row-desc">Mountain herb butter, charred lemon, roast potato.</span>
+        </div>
+        <div class="menu-row">
+          <span class="menu-row-name">Herb-Crusted Lamb Chops</span>
+          <span class="menu-row-leader"></span>
+          <span class="menu-row-price">Rs 3,200</span>
+          <span class="menu-row-desc">Local lamb, wild thyme crust, roasted root vegetables.</span>
+        </div>
+        <div class="menu-row">
+          <span class="menu-row-name">Wild Mushroom Risotto</span>
+          <span class="menu-row-leader"></span>
+          <span class="menu-row-tag">Vegetarian</span>
+          <span class="menu-row-price">Rs 1,900</span>
+          <span class="menu-row-desc">Foraged mushroom, aged cheese, mountain thyme.</span>
+        </div>
+        <div class="menu-row">
+          <span class="menu-row-name">Grilled Chicken Supreme</span>
+          <span class="menu-row-leader"></span>
+          <span class="menu-row-price">Rs 2,100</span>
+          <span class="menu-row-desc">Buttermilk marinade, charred greens, jus.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Chitrali Heritage -->
+    <div class="menu-category" id="chitrali">
+      <p class="menu-category-intro">Recipes carried through Chitrali households for generations, served the way they were meant to be — unhurried, and shared.</p>
+      <div class="menu-list">
+        <div class="menu-row">
+          <span class="menu-row-name">Shapik</span>
+          <span class="menu-row-leader"></span>
+          <span class="menu-row-tag">Heritage</span>
+          <span class="menu-row-price">Rs 900</span>
+          <span class="menu-row-desc">Layered flatbread, walnut ghee, wild honey.</span>
+        </div>
+        <div class="menu-row">
+          <span class="menu-row-name">Chitrali Lamb Qorma</span>
+          <span class="menu-row-leader"></span>
+          <span class="menu-row-tag">Heritage</span>
+          <span class="menu-row-price">Rs 2,800</span>
+          <span class="menu-row-desc">Slow-braised lamb, dried apricot, toasted spice.</span>
+        </div>
+        <div class="menu-row">
+          <span class="menu-row-name">Giyalt</span>
+          <span class="menu-row-leader"></span>
+          <span class="menu-row-tag">Heritage</span>
+          <span class="menu-row-price">Rs 1,050</span>
+          <span class="menu-row-desc">Buttered wheat porridge, mountain honey.</span>
+        </div>
+        <div class="menu-row">
+          <span class="menu-row-name">Mountain Herb Chapshuro</span>
+          <span class="menu-row-leader"></span>
+          <span class="menu-row-tag">Heritage</span>
+          <span class="menu-row-price">Rs 1,150</span>
+          <span class="menu-row-desc">Pan-fried stuffed bread, minced lamb, herbs.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Breads -->
+    <div class="menu-category" id="breads">
+      <div class="menu-list">
+        <div class="menu-row">
+          <span class="menu-row-name">Stone-Baked Naan</span>
+          <span class="menu-row-leader"></span>
+          <span class="menu-row-price">Rs 200</span>
+          <span class="menu-row-desc">Baked to order in our wood-fired oven.</span>
+        </div>
+        <div class="menu-row">
+          <span class="menu-row-name">Walnut Bread</span>
+          <span class="menu-row-leader"></span>
+          <span class="menu-row-price">Rs 320</span>
+          <span class="menu-row-desc">Whole wheat, toasted mountain walnut.</span>
+        </div>
+        <div class="menu-row">
+          <span class="menu-row-name">Mint &amp; Yoghurt Raita</span>
+          <span class="menu-row-leader"></span>
+          <span class="menu-row-price">Rs 280</span>
+          <span class="menu-row-desc">Garden mint, cracked pepper.</span>
+        </div>
+        <div class="menu-row">
+          <span class="menu-row-name">Seasonal Pickle Plate</span>
+          <span class="menu-row-leader"></span>
+          <span class="menu-row-price">Rs 350</span>
+          <span class="menu-row-desc">House-made, changes with the season.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Desserts -->
+    <div class="menu-category" id="desserts">
+      <div class="menu-list">
+        <div class="menu-row">
+          <span class="menu-row-name">Apricot &amp; Walnut Tart</span>
+          <span class="menu-row-leader"></span>
+          <span class="menu-row-tag">Signature</span>
+          <span class="menu-row-price">Rs 1,100</span>
+          <span class="menu-row-desc">Sun-dried apricot, walnut crust, cream.</span>
+        </div>
+        <div class="menu-row">
+          <span class="menu-row-name">Saffron Rice Pudding</span>
+          <span class="menu-row-leader"></span>
+          <span class="menu-row-price">Rs 850</span>
+          <span class="menu-row-desc">Slow-cooked, pistachio, saffron.</span>
+        </div>
+        <div class="menu-row">
+          <span class="menu-row-name">Mountain Honey Cake</span>
+          <span class="menu-row-leader"></span>
+          <span class="menu-row-price">Rs 950</span>
+          <span class="menu-row-desc">Local honey, spiced butter glaze.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Drinks -->
+    <div class="menu-category" id="drinks">
+      <div class="menu-list">
+        <div class="menu-row">
+          <span class="menu-row-name">Kahwa</span>
+          <span class="menu-row-leader"></span>
+          <span class="menu-row-price">Rs 350</span>
+          <span class="menu-row-desc">Green tea, cardamom, almond.</span>
+        </div>
+        <div class="menu-row">
+          <span class="menu-row-name">Mountain Berry Cordial</span>
+          <span class="menu-row-leader"></span>
+          <span class="menu-row-price">Rs 450</span>
+          <span class="menu-row-desc">Wild berry, mint, soda.</span>
+        </div>
+        <div class="menu-row">
+          <span class="menu-row-name">Fresh Apricot Juice</span>
+          <span class="menu-row-leader"></span>
+          <span class="menu-row-price">Rs 400</span>
+          <span class="menu-row-desc">Pressed to order, in season.</span>
+        </div>
+        <div class="menu-row">
+          <span class="menu-row-name">Pot of Chitrali Tea</span>
+          <span class="menu-row-leader"></span>
+          <span class="menu-row-price">Rs 300</span>
+          <span class="menu-row-desc">Black tea, mountain milk.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-note reveal">
+      <span>ⓘ</span>
+      <p><strong>A note on our menu:</strong> availability shifts with the season and what reaches us from the valley that day. Please let your server know of any allergies — most dishes can be adapted.</p>
+    </div>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">Beejan Restaurant</p>
+        <p class="footer-tag">Alpine dining in the mountains of Chitral, Khyber Pakhtunkhwa.</p>
+        <div class="footer-social mt-24">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="WhatsApp">WA</a>
+        </div>
+      </div>
+      <div>
+        <p class="footer-heading">Explore</p>
+        <ul class="footer-list">
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact &amp; Reservations</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-heading">Hours</p>
+        <ul class="footer-list">
+          <li>Mon – Fri: 12pm – 10pm</li>
+          <li>Sat – Sun: 11am – 11pm</li>
+          <li>Terrace closes at dusk</li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-heading">Find Us</p>
+        <ul class="footer-list">
+          <li>Chingoor Lower Chitral, Chitral</li>
+          <li>Khyber Pakhtunkhwa, Pakistan</li>
+          <li>+92 300 0000000</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> Beejan Restaurant. All rights reserved.</span>
+     
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/menu.js"></script>
+</body>
+</html>

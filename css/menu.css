@@ -1,0 +1,112 @@
+/* Menu page */
+.menu-tabs{
+  display:flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--line-dark);
+  margin-bottom: 64px;
+  position: sticky;
+  top: 74px;
+  background: var(--bg-dark);
+  z-index: 20;
+  padding-top: 8px;
+}
+.menu-tab{
+  background:none;
+  border:none;
+  color: var(--ink-dim);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  padding: 16px 20px;
+  position:relative;
+  transition: color .3s var(--ease);
+}
+.menu-tab::after{
+  content:"";
+  position:absolute; left:20px; right:20px; bottom:-1px; height:2px;
+  background: var(--brass);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform .35s var(--ease);
+}
+.menu-tab:hover{ color: var(--ink); }
+.menu-tab.is-active{ color: var(--ink); }
+.menu-tab.is-active::after{ transform: scaleX(1); }
+
+.menu-category{
+  display:none;
+}
+.menu-category.is-active{
+  display:block;
+  animation: fade-up .5s var(--ease) forwards;
+}
+.menu-category-intro{
+  max-width: 60ch;
+  margin-bottom: 44px;
+  color: var(--ink-dim);
+  font-size: 15px;
+}
+.menu-list{
+  display:grid;
+  gap: 0;
+}
+.menu-row{
+  display:flex;
+  align-items: baseline;
+  gap: 14px;
+  padding: 26px 0;
+  border-bottom: 1px solid var(--line-dark);
+}
+.menu-row-name{
+  font-family: var(--font-display);
+  font-size: 21px;
+  color: var(--ink);
+  white-space: nowrap;
+}
+.menu-row-leader{
+  flex: 1;
+  border-bottom: 1px dotted var(--line-dark);
+  transform: translateY(-6px);
+}
+.menu-row-price{
+  font-family: var(--font-mono);
+  font-size: 15px;
+  color: var(--brass);
+  white-space: nowrap;
+}
+.menu-row-tag{
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: .1em;
+  color: var(--pine-tag, #7f9c74);
+  border: 1px solid rgba(127,156,116,0.4);
+  padding: 3px 7px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.menu-row-desc{
+  flex-basis: 100%;
+  color: var(--ink-dim);
+  font-size: 14px;
+  margin-top: 4px;
+  order: 5;
+}
+@media (max-width: 640px){
+  .menu-row{ flex-wrap: wrap; }
+  .menu-row-leader{ display:none; }
+  .menu-tabs{ position: static; }
+}
+
+.menu-note{
+  margin-top: 64px;
+  padding: 28px 32px;
+  border: 1px solid var(--line-dark);
+  color: var(--ink-dim);
+  font-size: 13.5px;
+  display:flex;
+  gap:16px;
+  align-items:flex-start;
+}
+.menu-note strong{ color: var(--ink); }

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery — Beejan Restaurant</title>
+<meta name="description" content="A look inside Beejan Restaurant — the dining room, the terrace, the kitchen, and the mountains around Chitral.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Jost:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/gallery.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a href="index.html" class="brand"><span class="brand-mark">BEEJAN</span> Restaurant</a>
+  <nav class="nav">
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="btn btn-solid">Reserve</a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<section class="page-header">
+  <div class="page-header-media">
+    <img src="https://picsum.photos/seed/beejan-gallery-header/1800/900" alt="Restaurant terrace with mountain backdrop — placeholder">
+  </div>
+  <div class="wrap page-header-content">
+    <span class="eyebrow">Gallery</span>
+    <h1>The room, the table,<br>the view</h1>
+    <p class="page-header-sub">Every image here is a placeholder — swap in your own photography of the dining room, dishes, and the valley whenever it's ready.</p>
+  </div>
+</section>
+
+<section class="section section-dark section-tight">
+  <div class="wrap">
+    <div class="gallery-filters reveal">
+      <button class="gallery-filter is-active" data-filter="all">All</button>
+      <button class="gallery-filter" data-filter="interior">Interior</button>
+      <button class="gallery-filter" data-filter="food">Food</button>
+      <button class="gallery-filter" data-filter="views">Mountain Views</button>
+    </div>
+
+    <div class="masonry">
+      <div class="masonry-item is-shown" data-category="interior">
+        <img src="https://pix10.agoda.net/hotelImages/42023365/0/0e6100dca47b8f6a6bb26502030435e7.jpeg?ce=0&s=414x232" alt="Dining room with stone walls">
+        <div class="masonry-item-caption">Dining Room</div>
+      </div>
+      <div class="masonry-item is-shown" data-category="views">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbfE1M9jrKtlFFRaWsdLSMyc4m8M1gdccDhWl9OswuqWbQ9IgWrMTGjEDQ&s=10" alt="Ridge view at sunset from the terrace">
+        <div class="masonry-item-caption">Sunset Ridge</div>
+      </div>
+      <div class="masonry-item is-shown" data-category="food">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu7zjJRTktSEGipHMaZqeBI_XAHz0cQ0fBncGwRrSrUQ&s=10" alt="Plated river trout dish">
+        <div class="masonry-item-caption">River Trout</div>
+      </div>
+      <div class="masonry-item is-shown" data-category="interior">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGnC86gpooec6053t0w5Pz71oWHajJ_ntz95SSzAj2XA&s=10" alt="Terrace seating overlooking the valley">
+        <div class="masonry-item-caption">Terrace Seating</div>
+      </div>
+      <div class="masonry-item is-shown" data-category="food">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaLHrWjnJSmhNNVCedXIgOzpbv6kSMpHj4v2aYO7YROTr5fLN7BhyD1P88&s=10" alt="Shapik flatbread stack">
+        <div class="masonry-item-caption">Shapik</div>
+      </div>
+      <div class="masonry-item is-shown" data-category="views">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7w0kNDJSCnnvj0-nOo8SYEROWV2ATvWG-A718eNIiDuTSiS3Bb2tdJAs&s=10" alt="Tirich Mir peak from a distance">
+        <div class="masonry-item-caption">Tirich Mir</div>
+      </div>
+      <div class="masonry-item is-shown" data-category="interior">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6wBm_lEZa-TUsMfLduIErY52BNyx-pzDfMTe7ed2eew&s=10" alt="Open kitchen with wood-fired oven">
+        <div class="masonry-item-caption">The Kitchen</div>
+      </div>
+      <div class="masonry-item is-shown" data-category="food">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbmoiTvJp6xHndtOpmcIuSeoJavSWQkKSheemgvTLWmQ&s=10" alt="Apricot walnut tart on a plate">
+        <div class="masonry-item-caption">Apricot Tart</div>
+      </div>
+      <div class="masonry-item is-shown" data-category="views">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8j-Le8fP4m1nNazKVDe-Ru0kYmGPH3XEv6_Km1orXsh6uC_KEANvW1tR3&s=10" alt="Morning mist over the Chitral valley">
+        <div class="masonry-item-caption">Morning Mist</div>
+      </div>
+      <div class="masonry-item is-shown" data-category="interior">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCaVOQ1icA_nUJPpHmk_vGwrieeEl-bVzQ8XWu-tBLjw1QqALV60Pqsd8&s=10" alt="Table set for two at dusk">
+        <div class="masonry-item-caption">Table for Two</div>
+      </div>
+      <div class="masonry-item is-shown" data-category="food">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsv_aPy4x_oLztgGyWqkTRDDXUR8Pn4xc3qV7n-dIt2nG75TOtQpmM_fU&s=10" alt="Kahwa tea being poured">
+        <div class="masonry-item-caption">Kahwa Service</div>
+      </div>
+      <div class="masonry-item is-shown" data-category="views">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBujfiPBEE9NwDpixdigtCpcrd9AXJBjYAN_AZQqZU_g&s=10" alt="Snow-capped peaks framing the restaurant">
+        <div class="masonry-item-caption">The Ridgeline</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="lightbox">
+  <div class="lightbox-img-wrap">
+    <img class="lightbox-img" src="" alt="">
+    <p class="lightbox-caption"></p>
+  </div>
+  <button class="lightbox-close" aria-label="Close">✕</button>
+  <button class="lightbox-prev" aria-label="Previous image">‹</button>
+  <button class="lightbox-next" aria-label="Next image">›</button>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">Beejan Restaurant</p>
+        <p class="footer-tag">Alpine dining in the mountains of Chitral, Khyber Pakhtunkhwa.</p>
+        <div class="footer-social mt-24">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="WhatsApp">WA</a>
+        </div>
+      </div>
+      <div>
+        <p class="footer-heading">Explore</p>
+        <ul class="footer-list">
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact &amp; Reservations</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-heading">Hours</p>
+        <ul class="footer-list">
+          <li>Mon – Fri: 12pm – 10pm</li>
+          <li>Sat – Sun: 11am – 11pm</li>
+          <li>Terrace closes at dusk</li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-heading">Find Us</p>
+        <ul class="footer-list">
+          <li>Chingoor Lower Chitral, Chitral</li>
+          <li>Khyber Pakhtunkhwa, Pakistan</li>
+          <li>+92 300 0000000</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> Beejan Restaurant. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/gallery.js"></script>
+</body>
+</html>
